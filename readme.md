@@ -22,7 +22,7 @@ Developer from Medan, Indonesia. I build web apps with **TypeScript**, **PHP/Lar
 ## Tech Stack
 
 **Languages**  
-![Languages: TypeScript, JavaScript, PHP, HTML, CSS, Dart](https://skillicons.dev/icons?i=ts,js,php,html,css,dart)
+![Languages: TypeScript, JavaScript, PHP, HTML, CSS](https://skillicons.dev/icons?i=ts,js,php,html,css)
 
 **Frontend**  
 ![Frontend: React, Next.js, Vite, Vue, Tailwind CSS](https://skillicons.dev/icons?i=react,nextjs,vite,vue,tailwind)
@@ -36,7 +36,7 @@ Developer from Medan, Indonesia. I build web apps with **TypeScript**, **PHP/Lar
 **Tools**  
 ![Tools: Git, Bun, Docker, Vercel, Cloudflare](https://skillicons.dev/icons?i=git,bun,docker,vercel,cloudflare)
 
-## Projects
+## Latests Projects
 
 | Project                                                                                          | Description                                                                                                                                               | Stack                                                                 |
 | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
