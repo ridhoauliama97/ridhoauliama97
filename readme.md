@@ -36,6 +36,10 @@ Developer from Medan, Indonesia. I build web apps with **TypeScript**, **PHP/Lar
 **Tools**  
 ![Tools: Git, Bun, Docker, Vercel, Cloudflare](https://skillicons.dev/icons?i=git,bun,docker,vercel,cloudflare)
 
+## Knowledge
+
+REST API · LLM · RAG · pgvector · Semantic Search
+
 ## Latests Projects
 
 | Project                                                                                          | Description                                                                                                                                               | Stack                                                                 |
